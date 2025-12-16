@@ -1,0 +1,35 @@
+html, body, #app {
+    height: 100%;
+}
+
+nav{
+    background-color: #0cc0df;
+    color: #fff;
+}
+
+main{
+    min-height: 500px;
+}
+
+.btn-parkify-primary{
+    background-color: #0cc0df;
+    border-radius: 5px;
+    color: white;
+}
+
+.btn-parkify-primary:hover{
+    background-color: #14acc7;
+    transition-duration: 200ms;
+    color: white;
+}
+
+footer {
+    padding-top: 2em;
+    padding-bottom: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0cc0df;
+    color: #fff;
+}

@@ -1,0 +1,10 @@
+<x-layouts.main>
+    <x-slot:title>Sobre nosotros</x-slot:title>
+    <h1>Sobre nosotros</h1>
+    <div class="mt-4">
+        <p>En Parkify creemos que la movilidad urbana no debería ser un obstáculo en tu día a día. Por eso, nos dedicamos a ofrecer soluciones de estacionamiento inteligentes, seguras y accesibles, pensadas para simplificar la vida de quienes se desplazan en la ciudad. Nuestro compromiso es que encontrar un lugar para tu vehículo deje de ser una preocupación y se transforme en una experiencia rápida, confiable y transparente.</p>
+        <p>Contamos con garages estratégicamente ubicados en zonas clave de la ciudad, equipados con tecnología de control de acceso y monitoreo en tiempo real, para que siempre sepas qué espacios están disponibles. Además, nuestra plataforma digital te permite consultar, reservar y gestionar tus estacionamientos desde cualquier dispositivo, ofreciendo comodidad y tranquilidad a nuestros usuarios.</p>
+        <p>En Parkify no solo nos enfocamos en el servicio, sino también en la experiencia. Cada detalle, desde la interfaz de nuestra app hasta la atención personalizada en nuestros garages, está diseñado para ofrecer eficiencia, seguridad y facilidad de uso. Nuestro equipo está conformado por profesionales apasionados por la innovación tecnológica y la movilidad urbana, trabajando constantemente para incorporar mejoras que hagan tu experiencia aún más fluida y confiable.</p>
+        <p>Además, promovemos la sostenibilidad y la responsabilidad urbana, incentivando el uso racional de los espacios de estacionamiento y contribuyendo a un tránsito más ordenado y seguro. Con Parkify, estacionar deja de ser un problema y se convierte en una solución integral, pensada para quienes valoran su tiempo, su seguridad y la comodidad de contar con un servicio confiable en todo momento.</p>
+    </div>
+</x-layouts.main>
